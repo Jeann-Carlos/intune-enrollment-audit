@@ -1,0 +1,7 @@
+# Do not commit exported device lists, audit output, or anything with real
+# host or user names in it.
+*.csv
+*.log
+enrolled.txt
+out/
+output/
